@@ -1,0 +1,3 @@
+OMAR
+Bonjour, je m'appelle omar
+Le nom entré par l'utilisateur est asmaa et son age est 20
